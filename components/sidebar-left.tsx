@@ -99,7 +99,7 @@
         icon: Briefcase,
         pages: [
           { name: "Activity Planner", url: "/roles/tsa/activity/planner", icon: Target },
-          // { name: "Engr. Services", url: "/roles/tsa/activity/engineering", icon: Briefcase },
+          { name: "Engr. Services", url: "/roles/tsa/activity/engineering", icon: Briefcase },
           { name: "Historical Data (TaskList)", url: "/roles/tsa/activity/tasklist", icon: ClipboardList },
           { name: "Quotations", url: "/roles/tsa/activity/revised-quotation", icon: Compass },
           { name: "Daily Admin Task", url: "/roles/tsa/activity/notes", icon: FileText },
